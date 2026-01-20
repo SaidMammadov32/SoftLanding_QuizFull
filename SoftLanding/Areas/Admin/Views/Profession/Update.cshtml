@@ -1,0 +1,18 @@
+﻿@model ProfessionUpdateVM
+<div class="body-wrapper-inner">
+    <div class="container-fluid">
+        <!--  Row 1 -->
+        <div class="row">
+            <form method="post">
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Name</label>
+                    <input asp-for="Name" type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <span asp-validation-for="Name"></span>
+                </div>
+
+                <button asp-action="Update" asp-controller="Profession" type="submit" class="btn btn-primary">Submit</button>
+                <a class="btn btn-danger" asp-action="Index">Back</a>
+            </form>
+        </div>
+    </div>
+</div>
