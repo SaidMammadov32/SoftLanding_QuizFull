@@ -103,6 +103,8 @@ namespace SoftLanding.Services
             data.Title = model.Title;
             data.Image = filename;
             data.ProfessionId = model.ProfessionId;
+
+            await _context.SaveChangesAsync();
         }
     }
 }
